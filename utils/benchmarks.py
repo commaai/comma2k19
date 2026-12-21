@@ -1,4 +1,4 @@
-import coordinates as coord
+import utils.coordinates as coord
 import numpy as np
 from tqdm import tqdm
 
